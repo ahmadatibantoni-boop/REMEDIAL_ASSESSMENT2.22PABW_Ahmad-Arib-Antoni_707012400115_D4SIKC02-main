@@ -11,7 +11,7 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         User::updateOrCreate(
-            ['email' => 'atmintuwaga@jobfinder.t'],
+            ['email' => 'atmintuwaga@jobfinder.com'],
             [
                 'name' => 'Admin JobFinder',
                 'password' => Hash::make('atmin'),
@@ -20,10 +20,10 @@ class UserSeeder extends Seeder
         );
 
         User::updateOrCreate(
-            ['email' => 'pencarilowongan@jobfinder.com'],
+            ['email' => 'sobatnganggur@jobfinder.com'],
             [
                 'name' => 'Pelamar JobFinder',
-                'password' => Hash::make('lapanganpekerjaan'),
+                'password' => Hash::make('caripekerjaan'),
                 'role' => 'pelamar',
             ]
         );

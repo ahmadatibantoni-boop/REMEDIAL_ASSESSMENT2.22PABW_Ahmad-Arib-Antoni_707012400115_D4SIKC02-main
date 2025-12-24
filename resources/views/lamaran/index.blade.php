@@ -2,28 +2,28 @@
 
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-3">
-    <h4 class="mb-0">Data Lamaran</h4>
+    <h4 class="mb-0">Applications Data</h4>
 
     @if(auth()->user()->role === 'pelamar')
-    <a href="{{ route('lamaran.create') }}" class="btn btn-primary">Buat Lamaran</a>
+    <a href="{{ route('lamaran.create') }}" class="btn btn-primary">add vacacny</a>
     @endif
 </div>
 
-<div class="table-responsive border rounded">
-    <table class="table table-striped mb-0 align-middle">
-        <thead>
+<div class="table-responsive">
+    <table class="table table-striped table-bordered mb-0 align-middle rounded-4 overflow-hidden shadow-sm">
+        <thead class="table-primary">
             <tr>
-                <th style="width: 60px;">#</th>
+                <th style="width: 60px;">No</th>
 
                 @if(auth()->user()->role === 'admin')
-                <th>Pelamar</th>
+                <th>Applicant</th>
                 <th>Email</th>
                 @endif
 
-                <th>Lowongan</th>
-                <th>Deskripsi</th>
+                <th>Vacancy</th>
+                <th>Description</th>
                 <th style="width: 120px;">CV</th>
-                <th style="width: 240px;">Aksi</th>
+                <th style="width: 240px;">Actions</th>
             </tr>
         </thead>
 
@@ -48,8 +48,8 @@
 
                 <td>
                     @if($item->cv_file)
-                    <a href="{{ asset('storage/'.$item->cv_file) }}" target="_blank" class="btn btn-outline-secondary btn-sm">
-                        Lihat CV
+                    <a href="{{ asset('storage/'.$item->cv_file) }}" target="_blank" class="btn btn-outline-secondary btn-sm rounded-pill">
+                        View CV
                     </a>
                     @else
                     <span class="text-muted">-</span>
@@ -57,19 +57,19 @@
                 </td>
 
                 <td class="d-flex flex-wrap gap-2">
-                    <a class="btn btn-info btn-sm" href="{{ route('lamaran.show', $item->id) }}">Detail</a>
+                    <a class="btn btn-info btn-sm rounded-pill" href="{{ route('lamaran.show', $item->id) }}">Details</a>
 
                     @if(auth()->user()->role === 'pelamar')
-                    <a class="btn btn-warning btn-sm" href="{{ route('lamaran.edit', $item->id) }}">Edit</a>
+                    <a class="btn btn-warning btn-sm rounded-pill" href="{{ route('lamaran.edit', $item->id) }}">Edit</a>
                     @endif
 
                     @if(auth()->user()->role === 'admin')
                     <form method="POST" action="{{ route('lamaran.destroy', $item->id) }}">
                         @csrf
                         @method('DELETE')
-                        <button class="btn btn-danger btn-sm" type="submit"
-                            onclick="return confirm('Hapus lamaran?')">
-                            Hapus
+                        <button class="btn btn-danger btn-sm rounded-pill" type="submit"
+                            onclick="return confirm('Delete this application?')">
+                            Delete
                         </button>
                     </form>
                     @endif
@@ -79,7 +79,7 @@
             <tr>
                 <td class="text-center text-muted py-4"
                     colspan="{{ auth()->user()->role === 'admin' ? 7 : 5 }}">
-                    Belum ada data lamaran.
+                    No applications available.
                 </td>
             </tr>
             @endforelse

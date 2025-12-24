@@ -11,11 +11,7 @@
 
 <body class="bg-light">
 
-    <header class="bg-dark text-white py-3">
-        <div class="container fw-semibold">
-            JobFinder – Bandung Regency Job Opportunities Portal 
-        </div>
-    </header>
+    
 
     @auth
     {{-- Navbar wajib ada di: resources/views/partials/navbar.blade.php --}}
@@ -43,11 +39,6 @@
         @yield('content')
     </main>
 
-    <footer class="bg-white border-top py-3">
-        <div class="container text-muted">
-            © 2025 JobFinder Bandung
-        </div>
-    </footer>
 
     {{-- Bootstrap JS agar navbar toggler bekerja --}}
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

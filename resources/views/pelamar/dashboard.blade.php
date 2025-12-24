@@ -11,7 +11,7 @@
                         <i class="bi bi-person-circle me-2"></i> Dashboard Pelamar
                     </h3>
                     <p class="text-muted mb-4">
-                        Selamat datang! Kelola lamaran pekerjaanmu dengan mudah dan cepat.
+                        isi lamaran kamu
                     </p>
                 </div>
             </div>

@@ -8,7 +8,7 @@
 <div class="card border-0 shadow-lg rounded-4">
     <div class="card-body p-4 bg-light bg-opacity-75 rounded-3 text-center">
         <p class="mb-4 text-muted">
-            Anda dapat mengelola lowongan dan memantau lamaran pelamar dengan mudah dan cepat.
+            kelola laamaran
         </p>
 
         <div class="d-flex flex-wrap justify-content-center gap-3">

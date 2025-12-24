@@ -5,12 +5,12 @@
             @method('PATCH')
 
             <h5 class="fw-bold text-primary mb-4 d-flex align-items-center">
-                <i class="bi bi-person-circle me-2"></i> Update Profil
+                <i class="bi bi-person-circle me-2"></i> Update Profile
             </h5>
 
             <div class="mb-3">
                 <label class="form-label fw-semibold">
-                    <i class="bi bi-person me-1 text-secondary"></i> Nama
+                    <i class="bi bi-person me-1 text-secondary"></i> Name
                 </label>
                 <input type="text" name="name" 
                        class="form-control rounded-2 shadow-sm" 
@@ -28,7 +28,7 @@
 
             <div class="text-end">
                 <button class="btn btn-primary btn-sm fw-semibold px-4" type="submit">
-                    <i class="bi bi-save me-1"></i> Simpan
+                    <i class="bi bi-save me-1"></i> Save
                 </button>
             </div>
         </form>

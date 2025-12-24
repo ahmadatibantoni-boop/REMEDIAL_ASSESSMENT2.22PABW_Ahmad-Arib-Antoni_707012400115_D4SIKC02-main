@@ -5,26 +5,26 @@
             @method('PUT')
 
             <h5 class="fw-bold text-primary mb-4 d-flex align-items-center">
-                <i class="bi bi-lock-fill me-2"></i> Ubah Password
+                <i class="bi bi-lock-fill me-2"></i> Change Password
             </h5>
 
             <div class="mb-3">
                 <label class="form-label fw-semibold">
-                    <i class="bi bi-shield-lock me-1 text-secondary"></i> Password Saat Ini
+                    <i class="bi bi-shield-lock me-1 text-secondary"></i> Current Password
                 </label>
                 <input type="password" name="current_password" class="form-control rounded-2 shadow-sm" required>
             </div>
 
             <div class="mb-3">
                 <label class="form-label fw-semibold">
-                    <i class="bi bi-key me-1 text-secondary"></i> Password Baru
+                    <i class="bi bi-key me-1 text-secondary"></i> New Password
                 </label>
                 <input type="password" name="password" class="form-control rounded-2 shadow-sm" required>
             </div>
 
             <div class="mb-3">
                 <label class="form-label fw-semibold">
-                    <i class="bi bi-check2-circle me-1 text-secondary"></i> Konfirmasi Password Baru
+                    <i class="bi bi-check2-circle me-1 text-secondary"></i> Confirm New Password
                 </label>
                 <input type="password" name="password_confirmation" class="form-control rounded-2 shadow-sm" required>
             </div>
